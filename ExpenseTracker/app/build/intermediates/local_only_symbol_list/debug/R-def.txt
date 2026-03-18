@@ -1,0 +1,22 @@
+R_DEF: Internal format may change without notice
+local
+id btn_save
+id btn_search
+id et_amount
+id et_category
+id et_description
+id et_from_date
+id et_to_date
+id recycler_view
+id tv_amount
+id tv_category
+id tv_date
+id tv_description
+id tv_empty_state
+id tv_total_amount
+layout activity_main
+layout item_expense
+mipmap ic_launcher
+mipmap ic_launcher_round
+string app_name
+style Theme.ExpenseTracker
